@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 詳解九章算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc011.xml
+hash: sha256:5a2fc9bcb0ab49ba8df0b04e5a0b1b61288c6c8d0911223a8a4fda787ab15395

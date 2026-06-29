@@ -1,0 +1,27 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/markers/150
+seq: 150
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc011_tls_001-p74.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup70, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 21, content: '', id: KR3fc011_tls_001-p74.s2}
+  - {type: line-break, offset: 21, content: '', id: KX_2_dup73, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 42, content: '', id: KR3fc011_tls_001-p74.s3}
+  - {type: line-break, offset: 42, content: '', id: KX_3_dup73, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 43, content: '', id: KR3fc011_tls_001-p74.s4}
+  - {type: line-break, offset: 43, content: '', id: KX_4_dup72, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 65, content: '', id: KR3fc011_tls_001-p74.s5}
+  - {type: line-break, offset: 65, content: '', id: KX_5_dup72, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: 'tls:seg', offset: 81, content: '', id: KR3fc011_tls_001-p74.s6}
+  - {type: line-break, offset: 81, content: '', id: KX_6_dup69, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: 'tls:seg', offset: 96, content: '', id: KR3fc011_tls_001-p74.s20}
+  - {type: line-break, offset: 96, content: '', id: KX_20_dup65, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: 'tls:seg', offset: 117, content: '', id: KR3fc011_tls_001-p74.s21}
+  - {type: line-break, offset: 117, content: '', id: KX_21_dup65, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  - {type: 'tls:seg', offset: 138, content: '', id: KR3fc011_tls_001-p74.s22}
+  - {type: line-break, offset: 138, content: '', id: KX_22_dup65, _xml_error: duplicate-id, _xml_original_id: KX_22}
+  - {type: 'tls:seg', offset: 159, content: '', id: KR3fc011_tls_001-p74.s23}
+  - {type: line-break, offset: 159, content: '', id: KX_23_dup65, _xml_error: duplicate-id, _xml_original_id: KX_23}
+  back: []
+hash: sha256:9df35dd59dccafa687e54ba0f90983d757a6b57df7dd0af7e3f4465b132ae6e2

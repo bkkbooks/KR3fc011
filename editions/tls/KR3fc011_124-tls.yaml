@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/juan/124
+seq: 124
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 去根如勾折處如股折梢如弦通長如股弦和股弦和與勾求股法曰勾自乘爲實變股弦較乘股弦和如股弦和而一正除得股弦較以減股弦和餘二段
+  hash: sha256:d77a298fa0b16da1ad536678782fc85a7a8892abb38c06751bbbf34555a92abc
+metadata:
+  title: 詳解九章算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc011.xml
+hash: sha256:5bb7b5ee4b5a6c337bd2cf8c6aa443f4eba6ea8aeed1e3f161da9699ec2fbe64

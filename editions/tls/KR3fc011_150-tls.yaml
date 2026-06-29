@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/juan/150
+seq: 150
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 之高故爲山高也餘以乘五十三里爲實以人去木三里爲法實如法而一所得加木高卽山高此術勾股之義山不知高東五十三里有木長九十五尺人立木東三里目高七尺望木末與峯斜平問山高幾何答曰一百六十四丈九尺三分尺之二草曰以容積爲實山去木五十三里以一里一千五百尺通爲七萬九千五百尺以人目七尺減木高餘八十八尺相乘得六百九十九萬六千尺如餘勾而一人立木東三里卽四千五百尺得餘股一千五百五十四尺
+  hash: sha256:460c260ee410ef1a01df8995a61b1026c8444d97be6e4e69192cc3c5fc80f505
+metadata:
+  title: 詳解九章算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc011.xml
+hash: sha256:efa93f147182b365021e06de2da3d91e50f9790d6f468682cae2396881ed1b8c

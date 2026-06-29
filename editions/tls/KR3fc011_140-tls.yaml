@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/juan/140
+seq: 140
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 乘居一隅之積分因而四之卽得四隅之積分故以爲實開方除卽邑方也因而四之爲實開方除之卽得邑方草曰餘勾出北門三十步與餘股出西門七百五十步相乘二萬二千五百步得半邑方積四之爲實九萬步全邑開方除之
+  hash: sha256:74aa88f7637fef6411a34b111b18d8bfe90a535307ebbfbbf4001c2ad2308244
+metadata:
+  title: 詳解九章算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc011.xml
+hash: sha256:6e98d9c0c8ff3340d38c59365f3336c69381ea6f29687bb58a4504e298db5842

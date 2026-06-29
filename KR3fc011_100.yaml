@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc011/tls/v1/juan/100
+seq: 100
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 併而開方求弦面之數弦勾求股法曰勾自乘以減弦自乘餘開方除之弦自乘內有一勾積一股積今法減去其勾餘是股積開方知股數股弦求勾法曰股自乘以減弦自乘餘開方除之弦自乘中有一股一勾積以股減弦餘即勾實故開平方求之
+  hash: sha256:90041acd5c2d529ead31751272c86294729f71326e370a0691e6fc8d988bc644
+metadata:
+  title: 詳解九章算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc011.xml
+hash: sha256:cb677b8a2e022f9c4a235ea6f270ddb6144e53667053282df8b8b915533b5bf0
