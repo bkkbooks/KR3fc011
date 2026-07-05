@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 迷望可勝計邪居仁由義之士每不平之愚向獲善本不敢私藏而今而後聖人之法暗而復明仆而復起學之者得覩其全經悟之者必達微旨矣不亦善乎謹命工鏤板庶廣其傳四方君子得以鑒焉峕聖宋紹興十八年戊辰歲八月旦丙戌日寓臨安府汴陽學算榮棨序
-  hash: sha256:844db81a3a8a5830ce763fd8dc4639bed4ed5aca12a99d13524e02d41387b5ff
+  text: 迷望可勝計邪居仁由義之士每不平之愚向獲善本不敢私藏而今而後聖人之法暗而復明仆而復起學之者得覩其全經悟之者必達微旨矣不亦善乎謹命工鏤板庶廣其傳四方君子得以鑒焉峕聖宋紹興十八年戊辰歳八月旦丙戌日寓臨安府汴陽學算榮棨序
+  hash: sha256:47411803483eaab4e779792e5af130e89aa98929b4113d50b7085587aff1f8b1
 metadata:
   title: 詳解九章算法
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc011.xml
-hash: sha256:aeaf0cc2b828d8bcb9ba046788327c5e50b8f5e5f8b6a679e401ac5becef8972
+hash: sha256:fe1df0c77d69f51baa7a4de76a4c5e2fa36e926ce53dbeb2a6e6816989b27599

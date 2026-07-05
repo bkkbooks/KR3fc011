@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 乘居一隅之積分因而四之即得四隅之積分故以為實開方除即邑方也因而四之為實開方除之即得邑方草曰餘勾出北門三十步與餘股出西門七百五十步相乘二萬二千五百步得半邑方積四之為實九萬步全邑開方除之
-  hash: sha256:645f56ce1c72e3fd13e48643278a6888b74d73b3e762730ff4876f75121c648a
+  text: 乘居一隅之積分因而四之卽得四隅之積分故以爲實開方除卽邑方也因而四之爲實開方除之卽得邑方草曰餘勾出北門三十步與餘股出西門七百五十步相乘二萬二千五百步得半邑方積四之爲實九萬步全邑開方除之
+  hash: sha256:74aa88f7637fef6411a34b111b18d8bfe90a535307ebbfbbf4001c2ad2308244
 metadata:
   title: 詳解九章算法
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc011.xml
-hash: sha256:f823f3c50d16d22acd6d79bafc98f41a4916dfeec5dc89aa17d3ba2cf990ed84
+hash: sha256:6e98d9c0c8ff3340d38c59365f3336c69381ea6f29687bb58a4504e298db5842

@@ -13,14 +13,10 @@ markers:
   - {type: line-break, offset: 48, content: '', id: KX_4_dup135, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 56, content: '', id: KR3fc011_tls_001-p139.s5}
   - {type: line-break, offset: 56, content: '', id: KX_5_dup135, _xml_error: duplicate-id, _xml_original_id: KX_5}
-  - {type: substitution, offset: 66, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
-  - {type: substitution, offset: 74, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg', offset: 78, content: '', id: KR3fc011_tls_001-p139.s6}
   - {type: line-break, offset: 78, content: '', id: KX_6_dup132, _xml_error: duplicate-id, _xml_original_id: KX_6}
-  - {type: substitution, offset: 88, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg', offset: 91, content: '', id: KR3fc011_tls_001-p139.s7}
   - {type: line-break, offset: 91, content: '', id: KX_7_dup130, _xml_error: duplicate-id, _xml_original_id: KX_7}
-  - {type: substitution, offset: 93, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg', offset: 112, content: '', id: KR3fc011_tls_001-p139.s8}
   - {type: line-break, offset: 112, content: '', id: KX_8_dup132, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 122, content: '', id: KR3fc011_tls_001-p139.s9}
@@ -52,4 +48,4 @@ markers:
   - {type: 'tls:seg', offset: 307, content: '', id: KR3fc011_tls_001-p139.s23}
   - {type: line-break, offset: 307, content: '', id: KX_23_dup129, _xml_error: duplicate-id, _xml_original_id: KX_23}
   back: []
-hash: sha256:c3f4fed5cef80e9d89dcdd31576eadee93aa85024ad36f0110eeb7b0679f0fdf
+hash: sha256:a7899f38d35956d37b243bb6950a71d058c35e5356efd22798019c93bd8be1f3
